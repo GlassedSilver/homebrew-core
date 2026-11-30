@@ -2,8 +2,8 @@ class Grpc < Formula
   desc "Next generation open source RPC library and framework"
   homepage "https://grpc.io/"
   url "https://github.com/grpc/grpc.git",
-      tag:      "v1.85.4",
-      revision: "ee6c934222c4ad96bbec18845c4d8e8762983189"
+      tag:      "v1.86.0",
+      revision: "a7de7690dfd1a3d94cf77d36399b18f35cf94052"
   license "Apache-2.0"
   compatibility_version 7
   head "https://github.com/grpc/grpc.git", branch: "master"
